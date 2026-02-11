@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    container_name: brasileirao-api
+    ports:
+      - "8085:8080"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
